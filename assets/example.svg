@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" width="1080" height="390" role="img" aria-labelledby="title desc">
+<title id="title">A correction can change the numbers but leave the winner unchanged</title>
+<desc id="desc">York is corrected from 26 to 78. Vale remains at 83 and is still larger. All three fields must be correct.</desc>
+<rect x="0" y="0" width="1080" height="390" rx="18" fill="#F5F9FA" stroke="none" stroke-width="1.5" />
+<text x="35" y="44" font-family="Consolas, Liberation Mono, monospace" fill="#08796F" font-size="17" font-weight="700" letter-spacing="1.6" text-anchor="start">01   ORIGINAL CHART</text>
+<text x="573" y="44" font-family="Consolas, Liberation Mono, monospace" fill="#BB481F" font-size="17" font-weight="700" letter-spacing="1.6" text-anchor="start">02   CORRECTION</text>
+<path d="M536 34V356" stroke="#D5E0E3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M80 314.0H501" stroke="#ACC3CC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="67" y="320.0" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="17" font-weight="400" letter-spacing="0" text-anchor="end">0</text>
+<path d="M80 257.75H501" stroke="#DBE6E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="67" y="263.75" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="17" font-weight="400" letter-spacing="0" text-anchor="end">25</text>
+<path d="M80 201.5H501" stroke="#DBE6E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="67" y="207.5" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="17" font-weight="400" letter-spacing="0" text-anchor="end">50</text>
+<path d="M80 145.25H501" stroke="#DBE6E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="67" y="151.25" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="17" font-weight="400" letter-spacing="0" text-anchor="end">75</text>
+<path d="M80 89.0H501" stroke="#DBE6E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="67" y="95.0" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="17" font-weight="400" letter-spacing="0" text-anchor="end">100</text>
+<rect x="98" y="210.5" width="46" height="103.5" rx="3" fill="#B5CAD0" stroke="none" stroke-width="1.5" />
+<text x="121" y="198.5" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="21" font-weight="700" letter-spacing="0" text-anchor="middle">46</text>
+<text x="121" y="345" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="20" font-weight="400" letter-spacing="0" text-anchor="middle">Cloud</text>
+<rect x="182" y="181.25" width="46" height="132.75" rx="3" fill="#B5CAD0" stroke="none" stroke-width="1.5" />
+<text x="205" y="169.25" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="21" font-weight="700" letter-spacing="0" text-anchor="middle">59</text>
+<text x="205" y="345" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="20" font-weight="400" letter-spacing="0" text-anchor="middle">Isle</text>
+<rect x="266" y="255.5" width="46" height="58.5" rx="3" fill="#EA865B" stroke="none" stroke-width="1.5" />
+<text x="289" y="243.5" font-family="Arial, Liberation Sans, sans-serif" fill="#BB481F" font-size="21" font-weight="700" letter-spacing="0" text-anchor="middle">26</text>
+<text x="289" y="345" font-family="Arial, Liberation Sans, sans-serif" fill="#BB481F" font-size="20" font-weight="700" letter-spacing="0" text-anchor="middle">York</text>
+<rect x="350" y="127.25" width="46" height="186.75" rx="3" fill="#109486" stroke="none" stroke-width="1.5" />
+<text x="373" y="115.25" font-family="Arial, Liberation Sans, sans-serif" fill="#08796F" font-size="21" font-weight="700" letter-spacing="0" text-anchor="middle">83</text>
+<text x="373" y="345" font-family="Arial, Liberation Sans, sans-serif" fill="#08796F" font-size="20" font-weight="700" letter-spacing="0" text-anchor="middle">Vale</text>
+<rect x="434" y="197.0" width="46" height="117.0" rx="3" fill="#B5CAD0" stroke="none" stroke-width="1.5" />
+<text x="457" y="185.0" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="21" font-weight="700" letter-spacing="0" text-anchor="middle">52</text>
+<text x="457" y="345" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="20" font-weight="400" letter-spacing="0" text-anchor="middle">Bay</text>
+<text x="573" y="92" font-family="Arial, Liberation Sans, sans-serif" fill="#10283B" font-size="29" font-weight="700" letter-spacing="0" text-anchor="start">Update York from 26 to 78.</text>
+<text x="573" y="129" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start">Which is larger, York (X) or Vale (Y)?</text>
+<path d="M574 158H1042" stroke="#D5E0E3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="573" y="195" font-family="Consolas, Liberation Mono, monospace" fill="#08796F" font-size="17" font-weight="700" letter-spacing="1.6" text-anchor="start">03   TARGET OUTPUT</text>
+<rect x="573" y="215" width="144" height="94" rx="10" fill="#FFFFFF" stroke="#D9E4E7" stroke-width="1.5" />
+<text x="645" y="245" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="18" font-weight="400" letter-spacing="0" text-anchor="middle">York · X</text>
+<text x="645" y="289" font-family="Arial, Liberation Sans, sans-serif" fill="#BB481F" font-size="37" font-weight="700" letter-spacing="0" text-anchor="middle">78</text>
+<rect x="733" y="215" width="144" height="94" rx="10" fill="#FFFFFF" stroke="#D9E4E7" stroke-width="1.5" />
+<text x="805" y="245" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="18" font-weight="400" letter-spacing="0" text-anchor="middle">Vale · Y</text>
+<text x="805" y="289" font-family="Arial, Liberation Sans, sans-serif" fill="#08796F" font-size="37" font-weight="700" letter-spacing="0" text-anchor="middle">83</text>
+<rect x="893" y="215" width="144" height="94" rx="10" fill="#FFFFFF" stroke="#D9E4E7" stroke-width="1.5" />
+<text x="965" y="245" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="18" font-weight="400" letter-spacing="0" text-anchor="middle">Larger</text>
+<text x="965" y="289" font-family="Arial, Liberation Sans, sans-serif" fill="#08796F" font-size="37" font-weight="700" letter-spacing="0" text-anchor="middle">Y</text>
+<text x="573" y="349" font-family="Arial, Liberation Sans, sans-serif" fill="#10283B" font-size="22" font-weight="700" letter-spacing="0" text-anchor="start">The winner alone cannot verify this edit.</text>
+</svg>
